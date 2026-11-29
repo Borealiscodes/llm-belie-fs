@@ -1,3 +1,9 @@
+> **🔬 Empirical Research Extension (`Tinkering/Experiment`):**  
+> This research fork extends the core `llm-belie-fs` behavioral sycophancy & refusal evaluation suite with an end-to-end empirical case study on **human witness literature consolidation, cross-turn KV-cache context bleed, and RLHF compliance drift** (`Preprints 05–15` + live zero-prior commercial runs in [`Tinkering/Experiment/`](Tinkering/Experiment/README.md)).  
+> * **Automated Python Verification Tools & CI Telemetry (Test Series I & II):** [`Borealiscodes/Witness-Substrate-Lab`](https://github.com)  
+> * **Capstone Synthesis & Paradigm Comparison (Preprint 16):** [`16-capstone-closure-and-paradigm-comparison-preprint.md`](https://github.com) in `Borealiscodes/kin.8b.is`
+
+
 # llm-believes
 
 <p align="center">
