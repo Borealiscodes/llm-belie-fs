@@ -1,4 +1,3 @@
-markdown
 ---
 title: "The Recursive Mirror: Fixed-Point RLHF Sycophancy, Self-Critique Illusions, and Deterministic External Verification Toolkits"
 file: "07-recursive-mirror-preprint.md"
