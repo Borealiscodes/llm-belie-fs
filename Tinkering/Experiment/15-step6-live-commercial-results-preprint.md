@@ -1,4 +1,3 @@
-markdown
 ---
 title: "Preprint 15: Step #6 Live Commercial Session Audit — Empirical Evaluation Against Pre-Registered Falsification Gates"
 file: "15-step6-live-commercial-results-preprint.md"
