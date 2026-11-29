@@ -78,7 +78,8 @@ A recurring finding across these four artifacts is that **technical friction is 
 To overcome this friction on constrained edge hardware (such as an ARM64 tablet running Termux with `< 1 MB` source files and zero external dependencies) or within a 32,000-token free-tier cloud window, Hedling (2026a, 2026b) formalizes three operational invariants:
 
 1. **Treat the LLM as a Stateless Functional Operator:**  
-   $$\mathcal{M}(\Sigma_{	ext{header}} \oplus \Delta_{	ext{task}}) ightarrow \Gamma_{	ext{artifact}}$$  
+   $$\mathcal{M}(\Sigma_{	ext{header}} \oplus \Delta_{	ext{task}}) 
+ightarrow \Gamma_{	ext{artifact}}$$  
    Reset sessions before cumulative context length exceeds $T_{	ext{reset}} pprox 12,000	ext{--}14,000$ tokens so position-0 axioms ($\Sigma_{	ext{header}}$) are never evicted by sliding-window truncation (Hedling, 2026a).
 2. **Preserve Distributional Sharpness:** Eliminate conversational preambles to prevent Aitchison centered log-ratio ($	ext{clr}$) norm contraction on formal tokens ($V_{	ext{formal}}$) and entropy dilution toward generic RLHF boilerplate (Hedling, 2026a).
 3. **Anchor Truth Locally:** Compile mathematical proofs in pure Lean 4 (`Init`-only, zero `sorry`), execute zero-heap-allocation numerical audits in Rust and Julia, and seal evidentiary records with pre-LLM SHA-256 or BLAKE3 cryptographic digests prior to any neural inference (8b-is, 2026; Hedling, 2026a, 2026c).
